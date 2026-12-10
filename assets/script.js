@@ -19,3 +19,7 @@ if (/^[a-z2-7]{20,1024}$/.test(payload)) {
 } else {
   statusEl.textContent = "This invite link looks incomplete. Ask your pal to send it again.";
 }
+
+window.addEventListener("load", () => {
+    window.open(`pal2pal://${payload}`, "popup");
+  });
